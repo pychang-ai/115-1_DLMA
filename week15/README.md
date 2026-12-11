@@ -24,9 +24,10 @@
 
 ## 本週 Colab
 
-- [Lab11_colab_V2.ipynb — WGAN-GP（Colab 版，先上傳老師提供的 celeba_15k.zip）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab11_colab_V2.ipynb)　←　點開即用（GPU 約 30 分鐘）
+- [Lab11_colab_V3.ipynb — WGAN-GP（Colab 版，先上傳老師提供的 celeba_15k.zip）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab11_colab_V3.ipynb)　←　點開即用；上課先跑「快速展示」（10 個 epoch，GPU 約 5 分鐘），課本的 25 個 epoch（約 13 分鐘）課後再跑
+- [Lab11_colab_V2.ipynb — 上一版：內容同 V3，但沒有快速展示](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab11_colab_V2.ipynb)
 - [Lab11_colab_V1.ipynb — 舊版：可以跑完，但訓練會發散，產生的圖只有雜訊，不是人臉](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab11_colab_V1.ipynb)
-- Lab11 課本原版是資料夾專案 https://github.com/KUASWoodyLIN/TF2-WGAN，在現在的 Colab 會出錯，上課請用上一行的 Colab 版。
+- Lab11 課本原版是資料夾專案 https://github.com/KUASWoodyLIN/TF2-WGAN，在現在的 Colab 會出錯，上課請用上面的 Colab V3。
 - [Lab12_colab_V1.ipynb — YOLO v3 物件偵測（Colab 版，自動下載課本專案並修正，上傳自己的照片推論）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab12_colab_V1.ipynb)　←　點開即用，**作業W15 用這一本**
 - [Lab12_YOLO11_colab_V1.ipynb — 另一版：Ultralytics YOLO11（新一代 YOLO，安裝與推論都只要一行）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab12_YOLO11_colab_V1.ipynb)　←　點開即用，可以用同一批照片和 YOLO v3 比較
 - Lab12 課本原版是資料夾專案 https://github.com/KUASWoodyLIN/TF2-Yolo3，在現在的 Colab 會出錯，上課請用上面的 Colab 版。
