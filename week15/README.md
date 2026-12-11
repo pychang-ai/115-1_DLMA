@@ -14,7 +14,7 @@
 
 ## 作業W15 學習單（1 題）
 
-**題目**：clone 課本 Lab12 的 TF2-Yolo3 專案，下載 `yolov3.weights` 執行權重轉換，對你自備的 **3–5 張港區船舶照片**推論，截圖含 bounding box 與類別信心值，並用一段話說明 COCO 的 `boat` 類別在海事場景的表現與侷限。
+**題目**：用下方的 `Lab12_colab_V1.ipynb`（課本 Lab12 的 TF2-Yolo3 專案，已改成能在 Colab 執行）下載 `yolov3.weights` 執行權重轉換，對你自備的 **3–5 張港區船舶照片**推論，截圖含 bounding box 與類別信心值，並用一段話說明 COCO 的 `boat` 類別在海事場景的表現與侷限。
 
 **資料**：自備港區船舶照片 3–5 張；YOLO v3 COCO 預訓練權重（公開下載）。
 
@@ -26,7 +26,9 @@
 
 - [Lab11_colab_V1.ipynb — WGAN-GP（Colab 版，先上傳老師提供的 celeba_15k.zip）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab11_colab_V1.ipynb)　←　點開即用
 - Lab11 課本原版是資料夾專案 https://github.com/KUASWoodyLIN/TF2-WGAN，在現在的 Colab 會出錯，上課請用上一行的 Colab 版。
-- **Lab12（YOLO v3）是資料夾專案，不能一鍵開啟**，請在 Colab 新筆記本第一格執行：`!git clone https://github.com/KUASWoodyLIN/TF2-Yolo3`，再依該資料夾的 README 執行。
+- [Lab12_colab_V1.ipynb — YOLO v3 物件偵測（Colab 版，自動下載課本專案並修正，上傳自己的照片推論）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab12_colab_V1.ipynb)　←　點開即用，**作業W15 用這一本**
+- [Lab12_YOLO11_colab_V1.ipynb — 另一版：Ultralytics YOLO11（新一代 YOLO，安裝與推論都只要一行）](https://colab.research.google.com/github/pychang-ai/MMSLAB-TF2/blob/master/Lab12_YOLO11_colab_V1.ipynb)　←　點開即用，可以用同一批照片和 YOLO v3 比較
+- Lab12 課本原版是資料夾專案 https://github.com/KUASWoodyLIN/TF2-Yolo3，在現在的 Colab 會出錯，上課請用上面的 Colab 版。
 
 ## 註解：小考 2（CH07–CH12）
 
